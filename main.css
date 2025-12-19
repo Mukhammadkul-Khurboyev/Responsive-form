@@ -18,6 +18,7 @@ body {
 }
 
 .big-box {
+  padding-bottom: 68px;
   display: grid;
   grid-template-columns: 1fr;
   grid-template-rows: auto auto;
